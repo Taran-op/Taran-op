@@ -8,7 +8,7 @@
 
 ## 🧠 About Me
 - Taranjeet Singh
-- 18 years old  
+- 19 years old  
 - Passionate about building things from scratch  
 - Strong interest in full-stack development & systems  
 - All projects are **solo-built**
