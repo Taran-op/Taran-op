@@ -42,8 +42,9 @@
 ## 🐧 Projects
 - **Ghosty Linux** — Custom Linux distribution (personal project)  
 - Built **3D portfolio website**  
-- Building an **app** for the distro I made
+- Built **app** for the distro I made
 - Built web based Remote Control Centre for my distro named Ghosty (Arch Linux Distribution)
+- Frontier Launcher for RDR2 (community project)
 ---
 
 ## 🎨 Creative Skills
